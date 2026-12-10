@@ -1,3 +1,5 @@
+## 2026-12-10
+![image](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)[黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)
 ## 2026-12-09
 ![image](https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)[阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)
 ## 2026-12-08
