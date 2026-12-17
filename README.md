@@ -1,3 +1,5 @@
+## 2026-12-17
+![image](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)[第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)
 ## 2026-12-16
 ![image](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)[日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)
 ## 2026-12-15
