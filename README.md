@@ -1,3 +1,5 @@
+## 2026-12-30
+![image](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)[卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)
 ## 2026-12-29
 ![image](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)[巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)
 ## 2026-12-28
