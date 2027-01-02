@@ -1,3 +1,5 @@
+## 2027-01-02
+![image](https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)[倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)
 ## 2027-01-01
 ![image](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)[在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=HpEdgeAn)
 ## 2026-12-31
